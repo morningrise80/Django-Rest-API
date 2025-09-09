@@ -1,0 +1,33 @@
+/* Page background with a soft gradient + spacing */
+.home-wrapper {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #b3cded 0%, #ffffff 100%);
+}
+
+/* Empty state card */
+.empty-card {
+  border: none;
+  border-radius: 1rem;
+}
+
+/* Create form card */
+.create-card {
+  border: none;
+  border-radius: 1rem;
+}
+
+/* Slightly thicker inputs for a modern feel */
+.form-control {
+  padding: 0.7rem 0.9rem;
+  border-radius: 0.675rem;
+}
+
+/* Nice focus ring */
+.form-control:focus {
+  box-shadow: 0 0 0 .40rem rgba(0, 4, 9, 0.15);
+}
+
+/* Rounded primary button */
+.btn-primary {
+  border-radius: 0.75rem;
+}

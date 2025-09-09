@@ -1,0 +1,42 @@
+/* Centers the card full-height with a subtle gradient background */
+.auth-wrapper {
+  min-height: 100vh;
+  padding: 1.5rem;
+  background: linear-gradient(180deg, #f8f9fa 0%, #eef2f7 100%);
+}
+
+/* Card sizing on larger screens */
+.auth-card {
+  width: 100%;
+  max-width: 420px;
+  border: none;
+  border-radius: 1rem;
+}
+
+/* Tighten headings a bit */
+.auth-card .h3 {
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+/* Slightly thicker form controls for a modern feel */
+.form-control {
+  padding: 0.7rem 0.9rem;
+  border-radius: 0.675rem;
+}
+
+/* Make the primary button a bit rounder */
+.btn-primary {
+  border-radius: 0.75rem;
+}
+
+/* Nicer focus ring */
+.form-control:focus {
+  box-shadow: 0 0 0 .25rem rgba(13,110,253,.15);
+}
+
+/* Reduce alert top/bottom spacing inside the card */
+.alert {
+  margin-top: -0.25rem;
+  margin-bottom: 1rem;
+}

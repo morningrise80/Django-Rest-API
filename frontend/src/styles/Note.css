@@ -1,0 +1,41 @@
+/* Card container */
+.note-card {
+  border: none;
+  border-radius: 1rem;
+  margin-bottom: 1rem;
+  background: #aceaac;
+  transition: transform 120ms ease, box-shadow 120ms ease, background 120ms ease;
+}
+
+/* Slightly stronger shadow on hover (background shadow effect) */
+.note-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(16, 24, 40, 0.08);
+}
+
+/* Title + content */
+.note-title {
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+.note-content {
+  white-space: pre-wrap;     /* keeps line breaks from textarea */
+  word-break: break-word;    /* prevent overflow on long strings */
+  margin-top: 0.35rem;
+  margin-bottom: 0.75rem;
+  color: #344054;
+}
+
+/* Date badge */
+.note-date {
+  font-weight: 500;
+  align-self: center;
+  border-radius: 999px;
+  padding: 0.35rem 0.6rem;
+}
+
+/* tighter button radius to match card */
+.btn {
+  border-radius: 0.6rem;
+}
